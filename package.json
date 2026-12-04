@@ -1,9 +1,25 @@
 {
-  "name": "maria-jose-precificacao",
-  "version": "1.0.0",
+  "name": "maria-jose-plataforma",
+  "version": "5.0.0",
   "private": true,
-  "description": "Calculadora e cadastro de precificação por empresa - Maria José",
-  "scripts": {"dev": "vercel dev", "test": "node --test"},
-  "engines": {"node": ">=20"},
-  "dependencies": {"googleapis": "^144.0.0"}
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.mjs",
+    "seed": "node scripts/seed.mjs",
+    "migrate:pricing": "node scripts/migrate-pricing.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.0",
+    "googleapis": "^144.0.0",
+    "exceljs": "^4.4.0"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0"
+  }
 }
