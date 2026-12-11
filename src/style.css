@@ -48,3 +48,12 @@
 @media(max-width:1050px){.mj-module-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.mj-company-name{max-width:180px}.mj-top .signature{font-size:47px}}
 @media(max-width:650px){.mj-top{align-items:flex-start;flex-wrap:wrap;gap:18px;padding:15px}.mj-company-panel{width:100%;border-top:1px solid #e6ebe5;padding-top:13px;gap:9px}.mj-company-copy{flex:1}.mj-company-name{max-width:100%}.mj-company-avatar{width:47px;height:47px}.mj-module-nav{grid-template-columns:1fr 1fr;gap:8px}.mj-module{padding:13px 9px;display:grid;justify-items:center;text-align:center;gap:7px;font-size:12px}.mj-module-symbol{width:36px;height:36px}.mj-tools-caption{margin-left:0}.mj-tool-strip{gap:2px}.mj-home-link,.mj-tool{padding:8px 7px;font-size:11px}.mj-signout,.mj-change-company{font-size:10px}}
 @media print{.mj-navigation,.mj-company-panel{display:none!important}}
+/* V5.10 — agrupamentos financeiros e baixa com conta de destino */
+.mj-summary-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:12px 0}
+.mj-summary-strip>div{display:flex;flex-direction:column;gap:5px;padding:13px;border-radius:12px;border:1px solid var(--border,#dce4df);background:rgba(65,125,106,.05)}
+.mj-summary-strip strong{font-size:13px}.mj-summary-strip span{font-size:12px;color:var(--muted,#66756b)}
+.mj-receipt-overlay{position:fixed;z-index:9999;inset:0;background:rgba(10,26,21,.65);display:flex;justify-content:center;align-items:center;padding:18px;overflow-y:auto}
+.mj-receipt-dialog{width:min(100%,510px);background:#fdfcf8;color:#263b32;border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:15px;box-shadow:0 18px 60px #07120f55}
+.mj-receipt-dialog h2{font-size:22px;margin:0}.mj-receipt-dialog .f{width:100%}
+.mj-receipt-dialog input,.mj-receipt-dialog select,.mj-receipt-dialog textarea{width:100%;box-sizing:border-box}
+@media(max-width:560px){.mj-receipt-dialog{padding:18px}}
