@@ -104,3 +104,14 @@ body{background-color:#eeeee8;background-image:
 @media(max-width:700px){.mj-medal{padding:15px;gap:13px}.mj-medal-image{width:118px;height:118px;flex-basis:118px}.mj-medal-info strong{font-size:15px}.mj-medal-eyebrow{font-size:8px;letter-spacing:1px}.mj-medal-info span{font-size:11px}.mj-medal-info small{font-size:9px}}
 @media(max-width:410px){.mj-medal{flex-direction:column;text-align:center}.mj-medal-info{align-items:center}.mj-medal-image{width:170px;height:170px;flex-basis:170px}}
 @media print{.mj-medal{break-inside:avoid!important;box-shadow:none;print-color-adjust:exact;-webkit-print-color-adjust:exact}.mj-medal-image{width:140px;height:140px;flex-basis:140px}.mj-medal::after{display:none}}
+
+/* V5.13 — quatro módulos gerenciais / ferramentas secundárias */
+.mj-module-nav{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mj-module[data-route="dre"]{border-color:#d4c49a;background:linear-gradient(135deg,#fffdf5,#f3f5ef)}
+.mj-module[data-route="dre"] .mj-module-symbol{background:#efe5c6;color:#8b6b32}
+.mj-module[data-route="dre"].active{background:linear-gradient(135deg,#174b40,#275e50);color:white;border-color:#174b40}
+.mj-module[data-route="dre"].active .mj-module-symbol{background:#ffffff20;color:#f9e5b5}
+.mj-tool[data-route="pricing"]{display:inline-flex;align-items:center;gap:5px}
+.mj-tool[data-route="pricing"]::before{content:"◈";font-size:15px;color:#a77a5b}
+@media(max-width:1050px){.mj-module-nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.mj-module-nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
