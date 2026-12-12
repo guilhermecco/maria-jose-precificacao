@@ -57,3 +57,50 @@
 .mj-receipt-dialog h2{font-size:22px;margin:0}.mj-receipt-dialog .f{width:100%}
 .mj-receipt-dialog input,.mj-receipt-dialog select,.mj-receipt-dialog textarea{width:100%;box-sizing:border-box}
 @media(max-width:560px){.mj-receipt-dialog{padding:18px}}
+
+/* V5.11 — concreto arquitetônico discreto, luz diagonal e novos relatórios */
+body{background-color:#eeeee8;background-image:
+ linear-gradient(137deg,rgba(255,255,255,.72) 0%,rgba(255,255,255,.38) 19%,rgba(255,255,255,.08) 37%,rgba(27,63,54,.04) 82%),
+ radial-gradient(ellipse 90% 70% at 98% 0%,rgba(255,255,255,.95),rgba(255,255,255,.25) 50%,transparent 76%),
+ repeating-linear-gradient(13deg,rgba(79,94,83,.025) 0px,rgba(79,94,83,.025) 1px,transparent 1px,transparent 6px),
+ repeating-linear-gradient(102deg,rgba(82,91,82,.022) 0px,rgba(82,91,82,.022) 1px,transparent 1px,transparent 9px);
+ background-attachment:fixed}
+.shell{position:relative}
+.item-line{grid-template-columns:minmax(150px,2fr) minmax(85px,.75fr) minmax(110px,1fr) 36px}
+.item-line .mj-product-search{grid-column:1/-1}
+.item-line .mj-product-search input{background:#fff;border:1px solid #bad0c4;min-height:46px;font-weight:600}
+.mj-dre-card{background:linear-gradient(145deg,rgba(255,255,255,.97),rgba(247,248,243,.96));border:1px solid #d2ddd3}
+.mj-dre-list{display:grid;gap:3px}
+.mj-dre-line{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:11px 15px;border-radius:9px;background:#f2f6f1;font-size:13px}
+.mj-dre-line:nth-child(odd){background:#eaf1eb}
+.mj-dre-total{background:#1b5549!important;color:white;font-weight:800;font-size:15px;margin-top:4px;padding:17px}
+.mj-seal{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:16px 20px;border-radius:16px;background:#ebf1e9;border:1px solid #c4d5c3;color:#2a5749}
+.mj-seal strong{font-size:13px;letter-spacing:.5px}
+.mj-seal span{font-size:12px;color:inherit;opacity:.85}
+.mj-seal-emblem{font-size:12px;letter-spacing:1px;font-weight:900;border:2px solid currentColor;border-radius:999px;padding:7px 9px;margin-right:8px}
+.mj-profit{background:#e4f4e8;border-color:#83bc96;color:#1c6947}
+.mj-silver{background:linear-gradient(120deg,#eef1f3,#d2dae0);border-color:#a9b6bf;color:#475e6e}
+.mj-gold{background:linear-gradient(120deg,#faf0d8,#e7c778);border-color:#cda75d;color:#71511d}
+.mj-excellence{background:linear-gradient(120deg,#e4f1ec,#bddacb,#d1e8e2);border-color:#6aa492;color:#1c6055}
+@media(max-width:650px){.item-line{grid-template-columns:1fr 1fr}.item-line .mj-product-search{grid-column:1/-1}.mj-dre-line{font-size:12px}}
+@media print{body{background:#fff!important}.mj-seal,.mj-dre-total{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+
+/* V5.12 — medalhas reais, com níveis calculados no DRE; mantém Caveat e visual atual. */
+.mj-medal{display:flex;align-items:center;gap:25px;padding:18px 25px;background:linear-gradient(112deg,#fdfcf6,#f3f5ee);border:1px solid #d8e2d8;border-radius:22px;position:relative;overflow:hidden;box-shadow:0 12px 28px rgba(35,65,51,.07)}
+.mj-medal::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(130deg,transparent 46%,rgba(255,255,255,.60) 56%,transparent 67%);opacity:.65}
+.mj-medal-image{height:190px;width:190px;flex:0 0 190px;border-radius:50%;overflow:hidden;display:grid;place-items:center;position:relative;z-index:1;background:#f8f5eb;border:1px solid #eee8d7;box-shadow:0 6px 24px rgba(39,48,35,.11)}
+.mj-medal-image img{width:100%;height:100%;object-fit:cover;display:block}
+.mj-medal-info{position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-width:0}
+.mj-medal-eyebrow{font-size:10px;letter-spacing:1.8px;font-weight:800;color:#956f4d;text-transform:uppercase}
+.mj-medal-info strong{font-family:'DM Sans',Arial,sans-serif;font-weight:900;font-size:21px;line-height:1.2;letter-spacing:-.5px;color:#284f43}
+.mj-medal-info span{font-size:13px;line-height:1.5;color:#526b5e}
+.mj-medal-info small{font-size:10px;color:#76877b;line-height:1.5}
+.mj-medal-organization{border-color:#c8ad87;background:linear-gradient(120deg,#fbf8f1,#eee2d2)}
+.mj-medal-profit{border-color:#bfcfba;background:linear-gradient(120deg,#fbfaf2,#eaf3e8)}
+.mj-medal-silver{border-color:#bbc7d1;background:linear-gradient(120deg,#fafbfd,#edf1f6)}
+.mj-medal-gold{border-color:#d9bb70;background:linear-gradient(120deg,#fffdf4,#f7ebc9)}
+.mj-medal-excellence{border-color:#a9c7bd;background:linear-gradient(120deg,#fcfcf8,#e5f3ee)}
+@media(max-width:700px){.mj-medal{padding:15px;gap:13px}.mj-medal-image{width:118px;height:118px;flex-basis:118px}.mj-medal-info strong{font-size:15px}.mj-medal-eyebrow{font-size:8px;letter-spacing:1px}.mj-medal-info span{font-size:11px}.mj-medal-info small{font-size:9px}}
+@media(max-width:410px){.mj-medal{flex-direction:column;text-align:center}.mj-medal-info{align-items:center}.mj-medal-image{width:170px;height:170px;flex-basis:170px}}
+@media print{.mj-medal{break-inside:avoid!important;box-shadow:none;print-color-adjust:exact;-webkit-print-color-adjust:exact}.mj-medal-image{width:140px;height:140px;flex-basis:140px}.mj-medal::after{display:none}}
