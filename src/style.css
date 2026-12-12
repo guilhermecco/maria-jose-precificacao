@@ -228,3 +228,108 @@ body{background-color:#929c90!important;background-image:linear-gradient(125deg,
 .mj-center-fill,.bar{background:linear-gradient(90deg,#8cab99,#b5c8b5)!important}
 @media(max-width:560px){.auth{padding:24px 18px!important}.auth .signature{font-size:62px!important}.mj-medal-compact img{width:60px!important;height:60px!important}}
 @media print{body{background:#fff!important}.auth{box-shadow:none!important}.mj-medal-compact img{width:54px!important;height:54px!important}}
+
+
+/* ============================================================
+   MARIA JOSÉ · V5.17 IDENTIDADE VISUAL REFEITA
+   Mesma imagem arquitetônica no login e nos quatro módulos.
+   Arquivos estáticos servidos pela pasta public/ do Vite.
+   ============================================================ */
+:root { --mj-sage:#8eaa98; --mj-sage-dark:#6b8877; --mj-cream:#f9f6ee; --mj-ink:#35463c; }
+html { min-height:100%; background:#aaa39a; }
+body {
+  color:var(--mj-ink)!important;
+  min-height:100vh;
+  background-color:#aba39a!important;
+  background-image:linear-gradient(105deg,rgba(54,51,45,.22),rgba(54,50,43,.02) 42%,rgba(65,56,46,.05)),url('/identidade-mj/concreto-luz.jpg')!important;
+  background-size:cover!important;
+  background-position:center top!important;
+  background-repeat:no-repeat!important;
+  background-attachment:fixed!important;
+}
+body::before {content:none!important;display:none!important;}
+#app {min-height:100vh;background:transparent!important;}
+.shell {isolation:isolate;max-width:1420px;padding-top:22px;}
+.shell::before,.shell::after {display:none!important;content:none!important;}
+.shell > * {position:relative;z-index:1;}
+.mj-brand-art {display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:0!important;}
+.mj-logo-image {display:block!important;width:min(340px,100%)!important;max-height:115px;object-fit:contain;object-position:left center;filter:drop-shadow(0px 3px 4px rgba(30,35,30,.08));}
+.mj-top {
+  background:rgba(248,246,236,.87)!important;
+  backdrop-filter:blur(14px) saturate(115%);
+  border:1px solid rgba(255,252,245,.8)!important;
+  box-shadow:0 16px 48px rgba(36,38,30,.2)!important;
+  border-radius:22px!important;
+  padding:14px 22px!important;
+}
+.mj-navigation {filter:drop-shadow(0 10px 20px rgba(28,34,24,.1));}
+.mj-nav-title{color:#fdf9ee!important;text-shadow:0 1px 5px rgba(38,35,25,.5);font-size:11px!important;letter-spacing:2.3px!important;}
+.mj-module-nav{gap:14px!important;}
+.mj-module {
+  background:rgba(250,247,237,.92)!important;
+  border:1px solid rgba(255,255,247,.84)!important;
+  color:#486555!important;
+  box-shadow:0 12px 26px rgba(33,40,29,.13)!important;
+  backdrop-filter:blur(10px);
+  min-height:83px;
+  border-radius:17px!important;
+}
+.mj-module:hover,.tile:hover {transform:translateY(-3px);}
+.mj-module.active,.mj-module[data-route="dre"].active{
+  background:#92aa98!important;border-color:#b6c7b5!important;color:#fff!important;
+}
+.mj-module-symbol {background:#e5eee4!important;color:#73927e!important;}
+.mj-module.active .mj-module-symbol{color:white!important;background:#ffffff30!important;}
+.mj-tool-strip {background:rgba(250,247,239,.85)!important;backdrop-filter:blur(12px);border:1px solid rgba(255,254,244,.75)!important;box-shadow:0 8px 21px #342e2414;}
+.card,.metric,.mj-dre-card,.mj-inner-card {
+  background:rgba(251,249,242,.94)!important;
+  backdrop-filter:blur(15px);
+  border:1px solid rgba(249,249,237,.92)!important;
+  box-shadow:0 18px 50px rgba(32,40,29,.15)!important;
+}
+.hero {
+  background:linear-gradient(112deg,rgba(99,126,109,.91),rgba(157,178,160,.83))!important;
+  border:1px solid rgba(246,246,230,.6);
+  box-shadow:0 12px 36px rgba(35,44,33,.15);
+  backdrop-filter:blur(9px);
+}
+.hero h1{font-size:clamp(26px,2.6vw,39px)!important;letter-spacing:-.8px;}
+.tile {background:rgba(251,249,241,.93)!important;backdrop-filter:blur(13px);border:1px solid #f9f8eb!important;box-shadow:0 14px 35px #292c242b;}
+.tile strong {color:#496858!important;}
+.tile .symbol {background:#e6ede3!important;color:#7a9682!important;}
+.btn:not(.secondary):not(.danger):not(.copper) {background:#89a593!important;color:#fff!important;box-shadow:0 5px 15px #2a443029!important;}
+.btn.secondary{background:rgba(252,252,247,.9)!important;border-color:#d5e0d5!important;color:#577b67!important;}
+.f label {color:#63816e!important;}
+.f input,.f select,.f textarea{background:rgba(255,255,250,.95)!important;border:1px solid #cddbcf!important;color:#344c40!important;}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:#8ca997!important;box-shadow:0 0 0 3px rgba(140,169,151,.2)!important;}
+.mj-dre-total{background:#8da998!important;color:#fff!important;}
+.mj-dre-line,.mj-exec-row{background:#eff3eb!important;}
+.mj-dre-analysis.is-positive{background:#e8f0e5!important;border-color:#c8d8c4!important;}
+.mj-medal-compact{background:transparent!important;border:0!important;box-shadow:none!important;}
+.mj-medal-compact img{width:78px!important;height:78px!important;background:transparent!important;border:0!important;border-radius:0!important;object-fit:contain!important;}
+.mj-medal-compact-text strong{color:#587a68!important;}
+.mj-medal-image img{object-fit:contain!important;}
+/* Login uses the identical background and exact logo asset */
+.auth {
+  max-width:490px!important;
+  margin:9vh auto!important;
+  padding:29px 38px!important;
+  background:rgba(250,248,240,.89)!important;
+  border:1px solid rgba(255,251,241,.88)!important;
+  border-radius:24px!important;
+  box-shadow:0 28px 90px rgba(31,35,26,.32)!important;
+  backdrop-filter:blur(18px) saturate(118%);
+}
+.auth .brand{justify-content:center!important;margin:0 auto 16px!important;}
+.auth .mj-logo-image{width:min(365px,100%)!important;max-height:160px!important;object-position:center;}
+.auth .eyebrow,.auth h2{text-align:center!important;}
+.auth .section-title{font-size:19px!important;color:#526d5b!important;}
+.auth .btn{min-height:48px;}
+.mj-top .mj-logo-image{width:min(290px,100%)!important;max-height:95px!important;}
+.mj-dre-metrics .metric .v{font-size:clamp(17px,2vw,24px)!important;color:#648570!important;}
+.mj-company-name{color:#597866!important;}
+.mj-company-avatar{border:3px solid rgba(237,241,231,.95)!important;}
+.mj-center-fill,.bar{background:linear-gradient(0deg,#8aaa98,#b9cdbb)!important;}
+@media (max-width:950px){body{background-position:65% top!important}.mj-top{flex-wrap:wrap}.mj-logo-image{max-width:280px}.mj-module-nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){body{background-position:60% top!important}.shell{padding:15px 12px 50px}.auth{padding:20px 18px!important;margin:6vh auto!important}.auth .mj-logo-image{max-height:125px!important}.mj-module{min-height:78px;padding:10px!important}.mj-top .mj-logo-image{max-width:240px!important}.mj-dre-metrics{grid-template-columns:1fr 1fr!important}}
+@media print { body{background:#fff!important}.mj-top,.card,.metric{backdrop-filter:none!important;box-shadow:none!important;} .mj-logo-image{filter:none!important} }
