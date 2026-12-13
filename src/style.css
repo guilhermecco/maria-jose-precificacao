@@ -223,3 +223,15 @@ body { background-image:url('/identidade-mj/concreto-luz.jpg')!important; backgr
 .mj-login-logo,.mj-logo-image { object-fit:contain!important; filter:drop-shadow(0 3px 8px rgba(20,19,17,.3)); }
 .mj-stamp img { display:block; background:transparent!important; border:0!important; border-radius:0!important; object-fit:contain!important; }
 @media print { body{background:#fff!important;} .mj-stamp img{width:50px;height:50px;} }
+/* CORREÇÃO PONTUAL — MARIA JOSÉ — REMOVER GLOW DA LOGO */
+/* Cole no FINAL de src/style.css. Preserva tamanho, posição, fundo e demais telas. */
+.mj-logo-image,
+.mj-logo-header,
+.mj-login-logo,
+.mj-brand-art img,
+.mj-login-brand img {
+  filter: none !important;
+  -webkit-filter: none !important;
+  text-shadow: none !important;
+  box-shadow: none !important;
+}
