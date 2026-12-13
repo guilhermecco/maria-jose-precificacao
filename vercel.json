@@ -1,1 +1,9 @@
-{"version":2,"rewrites":[{"source":"/((?!api/|assets/).*)","destination":"/index.html"}]}
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/((?!api/|assets/|identidade-mj/|selos-mj/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
