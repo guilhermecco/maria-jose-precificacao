@@ -33,7 +33,7 @@ const companyStore=()=>{try{return JSON.parse(localStorage.getItem('mj_recent_co
 function saveCompany(name){let a=companyStore().filter(x=>x!==name);a.unshift(name);localStorage.setItem('mj_recent_companies',JSON.stringify(a.slice(0,20)))}
 const MJ_LOGO_CREAM='/identidade-mj/maria-jose-branca.png';
 const MJ_LOGO_GREEN='/identidade-mj/maria-jose-branca.png';
-function logo(){return `<div class="brand mj-brand-art"><img class="mj-logo-image mj-logo-header" src="${MJ_LOGO_CREAM}" alt="Maria José — Assistente Financeiro Virtual"></div>`}
+function logo(){return `<div class="brand mj-brand-art"><img class="mj-logo-image mj-logo-header" src="/identidade-mj/maria-jose-branca.png" alt="Maria José — Assistente Financeiro Virtual"></div>`}
 // V5.13: mantém a assinatura Caveat, separa DRE como módulo e move precificação para Ferramentas.
 function companyAvatar(){return state.companyLogo?`<img src="${css(state.companyLogo)}" alt="Foto de ${css(state.company?.name||'empresa')}" loading="lazy">`:`<span aria-hidden="true">${css((state.company?.name||'E').trim().slice(0,1).toUpperCase())}</span>`;}
 function header(){const canManage=!!(state.profile?.is_admin||state.profile?.can_manage_sellers);
