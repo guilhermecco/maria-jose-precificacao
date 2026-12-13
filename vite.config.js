@@ -1,2 +1,11 @@
 import {defineConfig} from 'vite';
-export default defineConfig({publicDir:'static',build:{outDir:'dist',emptyOutDir:true}});
+
+// Publica os arquivos de logo, fundo e selos guardados em /public.
+// O index.html continua carregando /src/main.js.
+export default defineConfig({
+  publicDir: 'public',
+  build: {
+    outDir: 'dist',
+    emptyOutDir: true,
+  },
+});
