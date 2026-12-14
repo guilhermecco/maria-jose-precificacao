@@ -235,3 +235,13 @@ body { background-image:url('/identidade-mj/concreto-luz.jpg')!important; backgr
   text-shadow: none !important;
   box-shadow: none !important;
 }
+/* V5.23 — componentes financeiros adicionais. Não modifica tema, logo, selos ou navegação. */
+.mj-due-alert{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:14px 20px;margin:0 0 18px;border:1px solid #dcc58e;border-left:5px solid #c58d2e;border-radius:15px;background:#fff7e5;color:#624c25;box-shadow:0 8px 22px rgba(93,72,34,.09)}
+.mj-due-alert>div{display:flex;flex-direction:column;gap:4px;min-width:0}.mj-due-alert strong{font-size:15px;color:#614822}.mj-due-alert span{font-size:13px;color:#766243}
+.mj-baja-hint{display:flex;align-items:center;font-size:13px;line-height:1.5;background:#f0f6f0;border:1px solid #d6e2d6;padding:13px 15px;border-radius:12px;color:#476254}
+.mj-payment-history{margin-top:18px;padding:12px 14px;border-radius:14px;border:1px solid #dbe5da;background:#f9fbf8}
+.mj-payment-history summary{font-weight:700;cursor:pointer;color:#506c5b}.mj-payment-history .table-scroll{margin-top:15px}
+.mj-pay-modal{width:min(630px,calc(100vw - 26px))!important;max-height:calc(100vh - 40px);overflow:auto}
+.mj-pay-summary{display:flex;flex-direction:column;gap:7px;margin:14px 0;padding:16px 18px;border-radius:14px;background:#f1f6ef;color:#3d604c}
+.mj-pay-summary strong{font-size:16px}.mj-pay-summary span{font-size:13px}
+@media(max-width:600px){.mj-due-alert{align-items:stretch;padding:14px}.mj-due-alert button{width:100%}.mj-pay-modal .formgrid{grid-template-columns:1fr}}
