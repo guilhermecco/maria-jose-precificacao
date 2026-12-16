@@ -341,9 +341,11 @@ function productResultRows(q){
  const results=state.catalog
   .filter(p=>p.active!==false)
   .filter(p=>!needle||searchable([p.name,p.description,p.sku,compactSku(p.sku),money(n(p.unit_price))].join(' ')).includes(needle))
-  .sort((a,b)=>a.name.localeCompare(b.name,'pt-BR'))
-  .slice(0,24);
- return results.map(p=>`<button type="button" class="mj-product-option" data-pick-product="${p.id}"><span class="col name">${css(p.name)}</span><span class="col sku">${css(compactSku(p.sku)||'—')}</span><span class="col value">${money(n(p.unit_price))}</span></button>`).join('')||'<div class="mj-product-empty">Nenhum produto encontrado.</div>';
+  .sort((a,b)=>a.name.localeCompare(b.name,'pt-BR'));
+ const count=results.length;
+ const heading=`<div class="mj-product-count" role="status" style="padding:10px 12px;font-size:12px;font-weight:600;color:#3c6656;background:#ecf4ee;border-bottom:1px solid #d2e0d5">${count} produto${count===1?'':'s'} encontrado${count===1?'':'s'}${!needle?' · Digite para filtrar por nome ou código':''}</div>`;
+ const buttons=results.map(p=>`<button type="button" class="mj-product-option" data-pick-product="${p.id}"><span class="col name">${css(p.name)}</span><span class="col sku">${css(compactSku(p.sku)||'—')}</span><span class="col value">${money(n(p.unit_price))}</span></button>`).join('');
+ return heading+(buttons||'<div class="mj-product-empty">Nenhum produto encontrado.</div>');
 }
 function selectedProductMarkup(product_id){
  const p=state.catalog.find(item=>item.id===product_id);
@@ -357,7 +359,7 @@ function orderLineHtml(x={}){
  const selected=x.product_id||'';
  const selectedProduct=state.catalog.find(p=>p.id===selected);
  const searchValue=selectedProduct?selectedProduct.name:'';
- return `<div class="item-line"><div class="f mj-product-picker"><label>Produto</label><input class="liProduct" type="hidden" value="${css(selected)}"><input class="liSearch" type="search" value="${css(searchValue)}" placeholder="Pesquisar por nome, código ou descrição"><div class="liChosen">${selectedProductMarkup(selected)}</div><div class="mj-product-menu" hidden><div class="mj-product-head"><span>Produto</span><span>Cód.</span><span>Valor</span></div><div class="mj-product-results">${productResultRows(searchValue)}</div></div></div>${field('Quantidade','liQuantity',x.quantity||1,'number','min="0.001" step="0.001"').replace('id="liQuantity"','class="liQuantity"')}${field('Preço unitário (R$)','liPrice',x.unit_price??selectedProduct?.unit_price??0,'number','min="0" step="0.01"').replace('id="liPrice"','class="liPrice"')}<button type="button" class="btn secondary tiny liRemove">×</button></div>`
+ return `<div class="item-line"><div class="f mj-product-picker"><label>Produto</label><input class="liProduct" type="hidden" value="${css(selected)}"><input class="liSearch" type="search" value="${css(searchValue)}" placeholder="Pesquisar por nome, código ou descrição"><div class="liChosen">${selectedProductMarkup(selected)}</div><div class="mj-product-menu" hidden><div class="mj-product-head"><span>Produto</span><span>Cód.</span><span>Valor</span></div><div class="mj-product-results" style="max-height:380px;overflow-y:auto;overscroll-behavior:contain">${productResultRows(searchValue)}</div></div></div>${field('Quantidade','liQuantity',x.quantity||1,'number','min="0.001" step="0.001"').replace('id="liQuantity"','class="liQuantity"')}${field('Preço unitário (R$)','liPrice',x.unit_price??selectedProduct?.unit_price??0,'number','min="0" step="0.01"').replace('id="liPrice"','class="liPrice"')}<button type="button" class="btn secondary tiny liRemove">×</button></div>`
 }
 function bindOrderLines(){
  app.querySelectorAll('.item-line').forEach(row=>{
