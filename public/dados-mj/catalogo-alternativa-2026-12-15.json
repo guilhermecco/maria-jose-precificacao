@@ -1,0 +1,3692 @@
+[
+  {
+    "sku": "0000000000317",
+    "name": "BOLSA P/EFEITOS GRANDE DE 51 A 80 CM ESPECIAL",
+    "unit": "UN",
+    "unit_price": 320.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000319",
+    "name": "BOLSA P/EFEITOS PEQUENA ATÉ 30 CM ESPECIAL  ESSE FAZER BAG HIGHLIGHTS",
+    "unit": "UN",
+    "unit_price": 329.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008715",
+    "name": "CAPA P/ CAIXA DE SUB NORTON  18/21 LUXO LEVE NYLON/ESPUMA",
+    "unit": "UN",
+    "unit_price": 260.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008691",
+    "name": "CAPA P/ LIRA STANDARD",
+    "unit": "UN",
+    "unit_price": 38.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000105",
+    "name": "CAPA P/ACORDEON 120 BAIXOS BLACK 600",
+    "unit": "UN",
+    "unit_price": 84.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000230",
+    "name": "CAPA P/ACORDEON 120 BAIXOS EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 243.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000117",
+    "name": "CAPA P/BONGÔ BLACK 600",
+    "unit": "UN",
+    "unit_price": 58.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000119",
+    "name": "CAPA P/BUMBO DE BATERIA 20X18 BLACK 600",
+    "unit": "UN",
+    "unit_price": 142.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000332",
+    "name": "CAPA P/BUMBO DE BATERIA 20X18 ESPECIAL",
+    "unit": "UN",
+    "unit_price": 260.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000334",
+    "name": "CAPA P/BUMBO DE BATERIA 22X18 ESPECIAL",
+    "unit": "UN",
+    "unit_price": 276.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008595",
+    "name": "CAPA P/CAIXA ACUSTICA  ELETRO VOICE ZLX 12  \" ESPECIAL",
+    "unit": "UN",
+    "unit_price": 257.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008608",
+    "name": "CAPA P/CAIXA ACUSTICA  EON 615  15\" ESPECIAL",
+    "unit": "UN",
+    "unit_price": 340.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007800",
+    "name": "CAPA P/CAIXA ACUSTICA 12\" BLACK 600",
+    "unit": "UN",
+    "unit_price": 154.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000130",
+    "name": "CAPA P/CAIXA ACUSTICA 15\"BLACK 600 (P/TRANSPORTAR)",
+    "unit": "UN",
+    "unit_price": 154.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007177",
+    "name": "CAPA P/CAIXA ACUSTICA COBERTURA LUXO LEVE P/S  UB 18/21 NYLON/ESPUMA",
+    "unit": "UN",
+    "unit_price": 305.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008590",
+    "name": "CAPA P/CAIXA ACUSTICA P/ RETORNO  H AUDIO NOVITE 12\" ESPECIAL",
+    "unit": "UN",
+    "unit_price": 273.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008600",
+    "name": "CAPA P/CAIXA ACÚSTICA SISTEMA DE SOM ESP  ECIAL - ULTRA 115",
+    "unit": "UN",
+    "unit_price": 380.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007587",
+    "name": "CAPA P/CAIXA ACUSTICA SUB GRAVE ESPECIAL",
+    "unit": "UN",
+    "unit_price": 390.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008690",
+    "name": "CAPA P/CAIXA GUERRA 10 X5,5 CM ESPECIAL",
+    "unit": "UN",
+    "unit_price": 99.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008704",
+    "name": "CAPA P/CAIXA GUERRA 14X08 CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 66.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000339",
+    "name": "CAPA P/CAIXA GUERRA 14X17CM ESPECIAL",
+    "unit": "UN",
+    "unit_price": 108.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008703",
+    "name": "CAPA P/CAIXA GUERRA 14X6,5 CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 66.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008662",
+    "name": "CAPA P/CAIXA STANER SR 315\" BLACK 600",
+    "unit": "UN",
+    "unit_price": 164.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000429",
+    "name": "CAPA P/CAJON BRASIL ECO INCLINADO BL  ACK 600 / LUXO LEVE",
+    "unit": "UN",
+    "unit_price": 99.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000344",
+    "name": "CAPA P/CAJON ESPECIAL",
+    "unit": "UN",
+    "unit_price": 212.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000045",
+    "name": "CAPA P/CAVAQUINHO BLACK 600",
+    "unit": "UN",
+    "unit_price": 45.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000046",
+    "name": "CAPA P/CAVAQUINHO STD",
+    "unit": "UN",
+    "unit_price": 19.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000239",
+    "name": "CAPA P/CLARINETA EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 117.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000047",
+    "name": "CAPA P/CONTRA BAIXO FORMATO BLACK 600",
+    "unit": "UN",
+    "unit_price": 72.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000243",
+    "name": "CAPA P/CONTRA BAIXO FORMATO EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 248.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000006",
+    "name": "CAPA P/CONTRA BAIXO STD N 600",
+    "unit": "UN",
+    "unit_price": 33.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000320",
+    "name": "CAPA P/FERRAGENS 110 ESPECIAL",
+    "unit": "UN",
+    "unit_price": 184.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000321",
+    "name": "CAPA P/FERRAGENS BATERIA 0.93X35X25  TAMANHO PADRAO ESPECIA",
+    "unit": "UN",
+    "unit_price": 170.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000322",
+    "name": "CAPA P/FERRAGENS BATERIA 1.30X35X25  ESPECIAL",
+    "unit": "UN",
+    "unit_price": 245.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000052",
+    "name": "CAPA P/GUITARRA COLORS",
+    "unit": "UN",
+    "unit_price": 57.8,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000051",
+    "name": "CAPA P/GUITARRA FORMATO BLACK 600",
+    "unit": "UN",
+    "unit_price": 64.9,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008128",
+    "name": "CAPA P/GUITARRA LUXO LEVE",
+    "unit": "UN",
+    "unit_price": 62.3,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000007",
+    "name": "CAPA P/GUITARRA STD N 600",
+    "unit": "UN",
+    "unit_price": 29.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000143",
+    "name": "CAPA P/JOGO PRATOS BATERIA 14 A 22 BLACK 600",
+    "unit": "UN",
+    "unit_price": 99.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007614",
+    "name": "CAPA P/MESA DE SOM BLACK 600  50X50X12 CM",
+    "unit": "UN",
+    "unit_price": 71.5,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000145",
+    "name": "CAPA P/PANDEIRO 10 BLACK 600",
+    "unit": "UN",
+    "unit_price": 30.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000008",
+    "name": "CAPA P/PANDEIRO 10 STD N 600",
+    "unit": "UN",
+    "unit_price": 16.5,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000146",
+    "name": "CAPA P/PANDEIRO 11 BLACK 600",
+    "unit": "UN",
+    "unit_price": 30.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000147",
+    "name": "CAPA P/PANDEIRO 12 BLACK 600",
+    "unit": "UN",
+    "unit_price": 33.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000009",
+    "name": "CAPA P/PANDEIRO 12 STD N 600",
+    "unit": "UN",
+    "unit_price": 16.5,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000377",
+    "name": "CAPA P/PEDAL DE BATERIA ESPECIAL",
+    "unit": "UN",
+    "unit_price": 116.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000378",
+    "name": "CAPA P/PEDAL DUPLO DE BATERIA ESPECIAL",
+    "unit": "UN",
+    "unit_price": 170.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008646",
+    "name": "CAPA P/PEDAL DUPLO DE BATERIA ESPECIAL",
+    "unit": "UN",
+    "unit_price": 95.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008727",
+    "name": "CAPA P/PEDESTAL MICROFONE  1.20X35X25 'ESPECI  AL",
+    "unit": "UN",
+    "unit_price": 240.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008638",
+    "name": "CAPA P/PIANO YAMAHA P-145/225 BLACK 600",
+    "unit": "UN",
+    "unit_price": 125.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000006671",
+    "name": "CAPA P/REPINIQUE 06X30 CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 37.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000154",
+    "name": "CAPA P/REPINIQUE 08X30CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 37.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000155",
+    "name": "CAPA P/REPINIQUE 10X30CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 47.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000157",
+    "name": "CAPA P/SAX ALTO BLACK 600",
+    "unit": "UN",
+    "unit_price": 53.9,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000355",
+    "name": "CAPA P/SURDO BATERIA 14X37 CM ESPECIAL",
+    "unit": "UN",
+    "unit_price": 142.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000168",
+    "name": "CAPA P/SURDO BATERIA 14X37CM BLAC  K 600",
+    "unit": "UN",
+    "unit_price": 83.6,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000356",
+    "name": "CAPA P/SURDO BATERIA 16X45 CM ESPECIAL",
+    "unit": "UN",
+    "unit_price": 209.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000170",
+    "name": "CAPA P/SURDO BATERIA 16X45CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 95.7,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008634",
+    "name": "CAPA P/TECLADO  YAMAHA SX-600/700/900 EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 246.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008623",
+    "name": "CAPA P/TECLADO BLACK 600 P/ YAMAH  A  P/45/85/95/125 88 TECLAS",
+    "unit": "UN",
+    "unit_price": 125.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000077",
+    "name": "CAPA P/TECLADO BLACK 600 P/DIVERSOS 61TECLAS",
+    "unit": "UN",
+    "unit_price": 95.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007673",
+    "name": "CAPA P/TECLADO BLACK 600 P/DIVERSOS 88 TECLAS",
+    "unit": "UN",
+    "unit_price": 125.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000261",
+    "name": "CAPA P/TECLADO EXPORT LINE P/KORG PA50",
+    "unit": "UN",
+    "unit_price": 246.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000294",
+    "name": "CAPA P/TECLADO EXPORT LINE P/YAMHA  PSR550 /3000",
+    "unit": "UN",
+    "unit_price": 250.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008717",
+    "name": "CAPA P/TECLADO ROLAND XPS 30 BLACK 600",
+    "unit": "UN",
+    "unit_price": 95.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000387",
+    "name": "CAPA P/TECLADO/PIANO DIGITAL C/MOVEL/  RACK COBERTURA EM CRISTAL PARCIAL  (P/  ROLAND/CASIO/YAMAHA, ETC..)",
+    "unit": "UN",
+    "unit_price": 47.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000359",
+    "name": "CAPA P/TON TON BATERIA 08X22CM ESPECIAL",
+    "unit": "UN",
+    "unit_price": 105.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000360",
+    "name": "CAPA P/TON TON BATERIA 10X25CM ESPECIAL",
+    "unit": "UN",
+    "unit_price": 94.6,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000204",
+    "name": "CAPA P/TON TON BATERIA 12X28 CM BL  ACK 600",
+    "unit": "UN",
+    "unit_price": 66.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000361",
+    "name": "CAPA P/TON TON BATERIA 12X28CM ESPECIAL",
+    "unit": "UN",
+    "unit_price": 119.9,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000176",
+    "name": "CAPA P/UKULELE BARITONO / GUITALELE BLACK  600",
+    "unit": "UN",
+    "unit_price": 63.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000088",
+    "name": "CAPA P/VIOLA NORMAL BLACK 600",
+    "unit": "UN",
+    "unit_price": 64.9,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000087",
+    "name": "CAPA P/VIOLA NORMAL COLORS",
+    "unit": "UN",
+    "unit_price": 52.8,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000022",
+    "name": "CAPA P/VIOLA NORMAL STD N 600",
+    "unit": "UN",
+    "unit_price": 29.9,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000094",
+    "name": "CAPA P/VIOLAO CLASSICO COLORS",
+    "unit": "UN",
+    "unit_price": 63.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000309",
+    "name": "CAPA P/VIOLAO CLASSICO EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 263.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008008",
+    "name": "CAPA P/VIOLAO CLASSICO LUXO LEVE",
+    "unit": "UN",
+    "unit_price": 62.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000037",
+    "name": "CAPA P/VIOLAO CLASSICO STD NYLON 600 C/BOLSO/  ALÇA TIRACOLO",
+    "unit": "UN",
+    "unit_price": 30.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008381",
+    "name": "CAPA P/VIOLAO FLAT COLORS",
+    "unit": "UN",
+    "unit_price": 63.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000093",
+    "name": "CAPA P/VIOLAO FOLK 12 CORDAS BLACK 600",
+    "unit": "UN",
+    "unit_price": 84.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000101",
+    "name": "CAPA P/VIOLAO FOLK COLORS",
+    "unit": "UN",
+    "unit_price": 66.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000442",
+    "name": "CAPA P/VIOLÃO FOLK JUMBO COLORS",
+    "unit": "UN",
+    "unit_price": 66.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000038",
+    "name": "CAPA P/VIOLAO FOLK STD NYLON 600 C/BOLSO/ALÇA  TIRACOLO",
+    "unit": "UN",
+    "unit_price": 34.9,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000028",
+    "name": "CAPA P/VIOLAO INFANTIL 3/4 STD N 600",
+    "unit": "UN",
+    "unit_price": 28.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000366",
+    "name": "CAPA P/ZABUMBA 16X22CM ESPECIAL",
+    "unit": "UN",
+    "unit_price": 106.7,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000368",
+    "name": "CAPA P/ZABUMBA 20X22CM ESPECIAL",
+    "unit": "UN",
+    "unit_price": 114.4,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000006666",
+    "name": "CAPA/ESTOJO MÉDIO LUXO",
+    "unit": "UN",
+    "unit_price": 180.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008557",
+    "name": "CAPA/ESTOJO P/QUINTON PARA FANFARRA  112X56X2  8 BLACK 600",
+    "unit": "UN",
+    "unit_price": 150.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000229",
+    "name": "PORTA BAQUETAS BLACK 600 40X25CM",
+    "unit": "UN",
+    "unit_price": 39.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000998",
+    "name": "ALÇA DE VIOLAO CLASSICO",
+    "unit": "UN",
+    "unit_price": 0.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000490",
+    "name": "BOLSA DE EFEITOS PEQUENA BLACK 600",
+    "unit": "UN",
+    "unit_price": 200.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000558",
+    "name": "BOLSA P/EFEITOS GRANDE BLACK 600",
+    "unit": "UN",
+    "unit_price": 280.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000002228",
+    "name": "BOLSA P/EFEITOS MEDIO DE 31 A 50 CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 530.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000318",
+    "name": "BOLSA P/EFEITOS MEDIO DE 31 A 50 CM ESPECIAL",
+    "unit": "UN",
+    "unit_price": 215.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007521",
+    "name": "BOLSA SOCORRISTA PEQUENA 40X22X12 S/DIVISORIA  NYLON 600",
+    "unit": "UN",
+    "unit_price": 39.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007902",
+    "name": "BOLSA SOCORRISTA TIPO MOCHILA  45X45X22 MOD.0  2 NYLON RIP STOP",
+    "unit": "UN",
+    "unit_price": 329.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000523",
+    "name": "BORDADOS DIVERSOS",
+    "unit": "UN",
+    "unit_price": 3.5,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000010051",
+    "name": "CAIXA ACUSTICA 10' BLACK 600 P/ DXR 10",
+    "unit": "UN",
+    "unit_price": 145.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000010050",
+    "name": "CAIXA ACUSTICA 10' ESPECIAL P/ DXR 10",
+    "unit": "UN",
+    "unit_price": 242.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000995",
+    "name": "CAIXA ACUSTICA 15\" JBL EON 315 STD",
+    "unit": "UN",
+    "unit_price": 120.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007692",
+    "name": "CAIXA ACUSTICA COBERTURA",
+    "unit": "UN",
+    "unit_price": 390.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007464",
+    "name": "CAIXA ACUSTICA DE 10\" BLACK 600",
+    "unit": "UN",
+    "unit_price": 140.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007478",
+    "name": "CAIXA ACUSTICA DE 10\" BLACK 600",
+    "unit": "UN",
+    "unit_price": 140.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007479",
+    "name": "CAIXA ACUSTICA DE 10\" ESPECIAL",
+    "unit": "UN",
+    "unit_price": 242.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000006465",
+    "name": "CAIXA ACUSTICA DE 15\" ESPECIAL",
+    "unit": "UN",
+    "unit_price": 276.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000009090",
+    "name": "CAIXA ACUSTICA DE 15' STD",
+    "unit": "UN",
+    "unit_price": 110.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007480",
+    "name": "CAIXA ACUSTICA DE 8\" BLACK 600",
+    "unit": "UN",
+    "unit_price": 140.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000082",
+    "name": "CAIXA ACUSTICA ELETRO VOICE 12' ESPECIAL",
+    "unit": "UN",
+    "unit_price": 330.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000200",
+    "name": "CAIXA ACUSTICA ESPECIAL WLG 12'",
+    "unit": "UN",
+    "unit_price": 257.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000100",
+    "name": "CAIXA ACUSTICA ESPECIAL WLG 15'",
+    "unit": "UN",
+    "unit_price": 276.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000449",
+    "name": "CAIXA ACUSTICA JBL 15' BLACK 600",
+    "unit": "UN",
+    "unit_price": 154.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000080",
+    "name": "CAIXA ACUSTICA JBL MAX 10 ESPECIAL",
+    "unit": "UN",
+    "unit_price": 240.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000081",
+    "name": "CAIXA ACUSTICA JBL MAX 12 ESPECIAL",
+    "unit": "UN",
+    "unit_price": 330.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000997",
+    "name": "CAIXA ACUSTICA STANER 15\" 315 STD",
+    "unit": "UN",
+    "unit_price": 120.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000888",
+    "name": "CAIXA ACUSTICA SUB GRAVE",
+    "unit": "UN",
+    "unit_price": 350.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000006667",
+    "name": "CAIXA DE GUERRA 8\" BLACK 600",
+    "unit": "UN",
+    "unit_price": 80.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000006668",
+    "name": "CAIXA DE GUERRA 8\" ESPECIAL",
+    "unit": "UN",
+    "unit_price": 140.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000001001",
+    "name": "CAIXA P/ ALTA",
+    "unit": "UN",
+    "unit_price": 870.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000083",
+    "name": "CAIXA SUB ACUSTICA ELETRO VOICE 12' ESPECIAL",
+    "unit": "UN",
+    "unit_price": 350.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000555",
+    "name": "CAPA BLACK 600 TECLADO CASIO CTS-200",
+    "unit": "UN",
+    "unit_price": 95.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000557",
+    "name": "CAPA BLACK 600 VIOLÃO 3/4 INFANTIL ROSA",
+    "unit": "UN",
+    "unit_price": 64.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000300",
+    "name": "CAPA CAIXA ACUSTICA EV EVOLVE 30 ESPECIAL",
+    "unit": "UN",
+    "unit_price": 276.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008990",
+    "name": "CAPA COBERTURA",
+    "unit": "UN",
+    "unit_price": 180.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008989",
+    "name": "CAPA DE CASE",
+    "unit": "UN",
+    "unit_price": 650.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000386",
+    "name": "CAPA LECOURUCCI COBERTURA CRISTAL TECLADO YAMAHA EW-425",
+    "unit": "UN",
+    "unit_price": 33.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000383",
+    "name": "CAPA LECOURUCCI PEDALEIRA GE-200 ESPECIAL",
+    "unit": "UN",
+    "unit_price": 130.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000384",
+    "name": "CAPA LECOURUCCI PEDALEIRA GE-300  ESPECIAL",
+    "unit": "UN",
+    "unit_price": 162.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000382",
+    "name": "CAPA LECOURUCCI PEDALEIRA GT-1 ESPECIAL",
+    "unit": "UN",
+    "unit_price": 162.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000380",
+    "name": "CAPA LECOURUCCI PEDALEIRA GT-100 ESPECIAL",
+    "unit": "UN",
+    "unit_price": 162.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000002589",
+    "name": "CAPA P/ BANDOLIM EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 131.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000701",
+    "name": "CAPA P/ BERIMBAU STD",
+    "unit": "UN",
+    "unit_price": 39.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000556",
+    "name": "CAPA P/ BLACK 600 GUITARRA INFANTIL ROSA",
+    "unit": "UN",
+    "unit_price": 60.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000700",
+    "name": "CAPA P/ BONGÔ STD",
+    "unit": "UN",
+    "unit_price": 29.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000900",
+    "name": "CAPA P/ BUMBO 26 BATERIA BLACK 600",
+    "unit": "UN",
+    "unit_price": 181.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000889",
+    "name": "CAPA P/ BUMBO 26 BATERIA ESPECIAL",
+    "unit": "UN",
+    "unit_price": 335.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008587",
+    "name": "CAPA P/ CAIXA ACUSTICA 8\" NOVITEC  ESPECIAL",
+    "unit": "UN",
+    "unit_price": 242.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000009621",
+    "name": "CAPA P/ CAIXA ACUSTICA H AUDIO NOVITEC 10' ESPECIAL",
+    "unit": "UN",
+    "unit_price": 245.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000996",
+    "name": "CAPA P/ CAIXA ACUSTICA H AUDIO NOVITEC 12' ESPECIAL",
+    "unit": "UN",
+    "unit_price": 320.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000002002",
+    "name": "CAPA P/ CAIXA ACUSTICA JBL MAX 12 BLACK 600",
+    "unit": "UN",
+    "unit_price": 160.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000301",
+    "name": "CAPA P/ CAIXA ACUSTICA STANER SR110A  BLACK 600",
+    "unit": "UN",
+    "unit_price": 140.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008686",
+    "name": "CAPA P/ CAIXA H AUDIO MONITOR 12M - ESPECIAL",
+    "unit": "UN",
+    "unit_price": 257.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000871",
+    "name": "CAPA P/ CAJON GIBÃO ESPECIAL",
+    "unit": "UN",
+    "unit_price": 220.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000009697",
+    "name": "CAPA P/ ESTOJO DE MICROFONE ESPECIAL",
+    "unit": "UN",
+    "unit_price": 220.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000418",
+    "name": "CAPA P/ GUITARRA GOTA NOVA EDIÇÃO",
+    "unit": "UN",
+    "unit_price": 64.9,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000006004",
+    "name": "CAPA P/ JOGO DE PRATO 14 Á 24 BLACK 600",
+    "unit": "UN",
+    "unit_price": 110.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000006005",
+    "name": "CAPA P/ JOGO DE PRATO 14 Á 24 ESPECIAL",
+    "unit": "UN",
+    "unit_price": 180.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000010004",
+    "name": "CAPA P/ JOGO DE PRATO 14 FANFARRA STD",
+    "unit": "UN",
+    "unit_price": 38.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000099",
+    "name": "CAPA P/ JOGO DE PRATO DE 14 A 24 BLACK 600",
+    "unit": "UN",
+    "unit_price": 115.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000385",
+    "name": "CAPA P/ MICROFONE ESPECIAL",
+    "unit": "UN",
+    "unit_price": 165.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007006",
+    "name": "CAPA P/ PÉ DE CONGA ESPECIAL",
+    "unit": "UN",
+    "unit_price": 190.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008639",
+    "name": "CAPA P/ PIANO CASIO CDP-160  BLACK 600",
+    "unit": "UN",
+    "unit_price": 125.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000777",
+    "name": "CAPA P/ PIANO ESPECIAL",
+    "unit": "UN",
+    "unit_price": 800.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000002978",
+    "name": "CAPA P/ REBOLO 10X50 BLACK 600",
+    "unit": "UN",
+    "unit_price": 57.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000001005",
+    "name": "CAPA P/ RIFLE ESPECIAL",
+    "unit": "UN",
+    "unit_price": 190.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000005588",
+    "name": "CAPA P/ SUB EV 50 ESPECIAL",
+    "unit": "UN",
+    "unit_price": 340.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000001000",
+    "name": "CAPA P/ SUB TRIPLO",
+    "unit": "UN",
+    "unit_price": 680.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000478",
+    "name": "CAPA P/ SUPORTE STD",
+    "unit": "UN",
+    "unit_price": 75.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008586",
+    "name": "CAPA P/ TECLADO  ROLAND XPS 60 EXPORTE LINE",
+    "unit": "UN",
+    "unit_price": 246.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000600",
+    "name": "CAPA P/ TECLADO BLACK 600 P/ EW 300",
+    "unit": "UN",
+    "unit_price": 114.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000078",
+    "name": "CAPA P/ TECLADO COLORS P/ DIVERSOS 61 TECLAS",
+    "unit": "UN",
+    "unit_price": 79.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008486",
+    "name": "CAPA P/ TECLADO EXPORT LINE P/ SX 600",
+    "unit": "UN",
+    "unit_price": 246.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000401",
+    "name": "CAPA P/ TECLADO MÉDIO 5/8 BLACK 600",
+    "unit": "UN",
+    "unit_price": 100.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000254",
+    "name": "CAPA P/ TECLADO MÉDIO 5/8 COLORS",
+    "unit": "UN",
+    "unit_price": 79.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007878",
+    "name": "CAPA P/ TECLADO MEDIO 5/8 STD",
+    "unit": "UN",
+    "unit_price": 50.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000001830",
+    "name": "CAPA P/ TECLADO PIANO CASIO CDP-160 EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 349.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000005560",
+    "name": "CAPA P/ TECLADO PRIVIA 88 TECLAS BLACK 600",
+    "unit": "UN",
+    "unit_price": 129.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000005559",
+    "name": "CAPA P/ TECLADO PRIVIA 88 TECLAS ESPECIAL",
+    "unit": "UN",
+    "unit_price": 320.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008729",
+    "name": "CAPA P/ TECLADO PSR SX 920 EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 246.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007005",
+    "name": "CAPA P/ TIMBALES ESPECIAL",
+    "unit": "UN",
+    "unit_price": 190.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000598",
+    "name": "CAPA P/ UKULELE CONCERT STD",
+    "unit": "UN",
+    "unit_price": 16.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000599",
+    "name": "CAPA P/ UKULELE SOPRANO STD",
+    "unit": "UN",
+    "unit_price": 16.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000308",
+    "name": "CAPA P/ VIOLA NORMAL EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 218.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000572",
+    "name": "CAPA P/ VIOLÃO CLASSICO BLACK 600 ROSA",
+    "unit": "UN",
+    "unit_price": 76.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000103",
+    "name": "CAPA P/ACORDEON 48 BAIXOS BLACK 600",
+    "unit": "UN",
+    "unit_price": 74.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000231",
+    "name": "CAPA P/ACORDEON 48 BAIXOS EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 210.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000104",
+    "name": "CAPA P/ACORDEON 80 BAIXOS BLACK 600",
+    "unit": "UN",
+    "unit_price": 74.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000233",
+    "name": "CAPA P/ACORDEON 80 BAIXOS EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 210.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000110",
+    "name": "CAPA P/ATABAQUE/TIMBA 14X90CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 94.6,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000326",
+    "name": "CAPA P/ATABAQUE/TIMBA 14X90CM ESPECIAL",
+    "unit": "UN",
+    "unit_price": 295.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000029",
+    "name": "CAPA P/BANDOLIN BLACK 600",
+    "unit": "UN",
+    "unit_price": 45.1,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000030",
+    "name": "CAPA P/BANJO BLACK 600",
+    "unit": "UN",
+    "unit_price": 45.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000236",
+    "name": "CAPA P/BOMBARDAO EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 287.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000329",
+    "name": "CAPA P/BONGÔ ESPECIAL",
+    "unit": "UN",
+    "unit_price": 145.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000330",
+    "name": "CAPA P/BUMBO DE BATERIA 16X16 ESPECIAL",
+    "unit": "UN",
+    "unit_price": 238.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000118",
+    "name": "CAPA P/BUMBO DE BATERIA 18X16 BLACK 600",
+    "unit": "UN",
+    "unit_price": 123.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000331",
+    "name": "CAPA P/BUMBO DE BATERIA 18X16 ESPECIAL",
+    "unit": "UN",
+    "unit_price": 238.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000121",
+    "name": "CAPA P/BUMBO DE BATERIA 22X16 BLACK 600",
+    "unit": "UN",
+    "unit_price": 144.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000333",
+    "name": "CAPA P/BUMBO DE BATERIA 22X16 ESPECIAL",
+    "unit": "UN",
+    "unit_price": 374.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000120",
+    "name": "CAPA P/BUMBO DE BATERIA 22X18 BLACK 600",
+    "unit": "UN",
+    "unit_price": 144.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000568",
+    "name": "CAPA P/BUMBO DE BATERIA 24X18 BLACK 600",
+    "unit": "UN",
+    "unit_price": 171.6,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008556",
+    "name": "CAPA P/BUMBO DE FANFARRA 14 X14 BLACK 600",
+    "unit": "UN",
+    "unit_price": 129.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007378",
+    "name": "CAPA P/BUMBO DE FANFARRA 16 X14 BLACK 600",
+    "unit": "UN",
+    "unit_price": 129.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007391",
+    "name": "CAPA P/BUMBO DE FANFARRA 18 X14 BLACK 600",
+    "unit": "UN",
+    "unit_price": 129.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007405",
+    "name": "CAPA P/BUMBO DE FANFARRA 20 X14 BLACK 600",
+    "unit": "UN",
+    "unit_price": 146.2,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007419",
+    "name": "CAPA P/BUMBO DE FANFARRA 22 X14 BLACK 600",
+    "unit": "UN",
+    "unit_price": 149.1,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008594",
+    "name": "CAPA P/CAIXA ACÚSTICA  ELETRO VOI  CE ZLX 15\" ESPECIAL",
+    "unit": "UN",
+    "unit_price": 292.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008593",
+    "name": "CAPA P/CAIXA ACUSTICA 15\" BLACK 600 P/ H AUDIO NOVITEC 15\"",
+    "unit": "UN",
+    "unit_price": 216.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008596",
+    "name": "CAPA P/CAIXA ACUSTICA BLACK 600",
+    "unit": "UN",
+    "unit_price": 330.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000001002",
+    "name": "CAPA P/CAIXA ACÚSTICA BLACK 600 15'",
+    "unit": "UN",
+    "unit_price": 180.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000500",
+    "name": "CAPA P/CAIXA ACUSTICA COBERTURA BLACK 600",
+    "unit": "UN",
+    "unit_price": 66.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000988",
+    "name": "CAPA P/CAIXA ACUSTICA DBR 12\" ESPECIAL",
+    "unit": "UN",
+    "unit_price": 257.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008606",
+    "name": "CAPA P/CAIXA ACUSTICA ESPECIAL",
+    "unit": "UN",
+    "unit_price": 490.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007465",
+    "name": "CAPA P/CAIXA ACUSTICA MEDIA 12\" ESPECIAL",
+    "unit": "UN",
+    "unit_price": 257.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008601",
+    "name": "CAPA P/CAIXA ACÚSTICA SISTEMA DE SOM BLACK 600",
+    "unit": "UN",
+    "unit_price": 280.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008602",
+    "name": "CAPA P/CAIXA ACÚSTICA SISTEMA DE SOM ESP ECIAL - ULTRA 118",
+    "unit": "UN",
+    "unit_price": 380.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000010030",
+    "name": "CAPA P/CAIXA ACÚSTICA SUB 18' BLACK 600",
+    "unit": "UN",
+    "unit_price": 230.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000006008",
+    "name": "CAPA P/CAIXA ACÚSTICA SUB GRAVE BLACK 600 UL TRA 118",
+    "unit": "UN",
+    "unit_price": 240.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008581",
+    "name": "CAPA P/CAIXA ACÚSTICA SUB GRAVE ESPECIAL - UL  TRA 118",
+    "unit": "UN",
+    "unit_price": 380.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008726",
+    "name": "CAPA P/CAIXA ATIVA LCR 712 DA LEACS ' BLACK  600",
+    "unit": "UN",
+    "unit_price": 154.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008671",
+    "name": "CAPA P/CAIXA ATIVA YAMAHA DBR15\" BLACK 600",
+    "unit": "UN",
+    "unit_price": 200.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000899",
+    "name": "CAPA P/CAIXA ATIVA YAMAHA DBR15\" ESPECIAL",
+    "unit": "UN",
+    "unit_price": 276.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000524",
+    "name": "CAPA P/CAIXA GUERRA 10\"X17 CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 59.4,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007055",
+    "name": "CAPA P/CAIXA GUERRA 10X4 ESPECIAL",
+    "unit": "UN",
+    "unit_price": 97.9,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000338",
+    "name": "CAPA P/CAIXA GUERRA 12X17 CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 63.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000337",
+    "name": "CAPA P/CAIXA GUERRA 12X17 CM ESPECIAL",
+    "unit": "UN",
+    "unit_price": 117.48,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000131",
+    "name": "CAPA P/CAIXA GUERRA 13X17 CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 62.7,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008844",
+    "name": "CAPA P/CAIXA GUERRA 14\" ESPECIAL",
+    "unit": "UN",
+    "unit_price": 115.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000560",
+    "name": "CAPA P/CAIXA GUERRA 14\"X12\" TENOR P/FANFARRA BLACK 600",
+    "unit": "UN",
+    "unit_price": 68.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000132",
+    "name": "CAPA P/CAIXA GUERRA 14X17CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 66.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000703",
+    "name": "CAPA P/CAIXA GUERRA 14X6,5 CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 66.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008675",
+    "name": "CAPA P/CAIXA HIGH STROKE 14X12 P/FANFARRA BLA  CK 600",
+    "unit": "UN",
+    "unit_price": 83.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000563",
+    "name": "CAPA P/CAJON FSA CONFORT BLACK 600",
+    "unit": "UN",
+    "unit_price": 99.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000144",
+    "name": "CAPA P/CAJON FSA ELITE/STANDARD BL  ACK 600",
+    "unit": "UN",
+    "unit_price": 99.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008471",
+    "name": "CAPA P/CAJON FSA GIBAO BLACK 600",
+    "unit": "UN",
+    "unit_price": 105.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000122",
+    "name": "CAPA P/CAVACO \"COLORS\"",
+    "unit": "UN",
+    "unit_price": 38.5,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008176",
+    "name": "CAPA P/CAVACO LUXO LEVE",
+    "unit": "UN",
+    "unit_price": 38.5,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000005",
+    "name": "CAPA P/CAVACO STD",
+    "unit": "UN",
+    "unit_price": 18.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000238",
+    "name": "CAPA P/CAVAQUINHO EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 130.9,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000124",
+    "name": "CAPA P/CLARINETA BLACK 600",
+    "unit": "UN",
+    "unit_price": 55.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000125",
+    "name": "CAPA P/CONGA BLACK 600",
+    "unit": "UN",
+    "unit_price": 180.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000240",
+    "name": "CAPA P/CONGA ESPECIAL",
+    "unit": "UN",
+    "unit_price": 240.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000006877",
+    "name": "CAPA P/CONGAS COMPACTA (DUPLO) ESPECIA",
+    "unit": "UN",
+    "unit_price": 250.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008456",
+    "name": "CAPA P/CONGAS COMPACTA INDIVIDUAL ESPECIAL",
+    "unit": "UN",
+    "unit_price": 160.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000126",
+    "name": "CAPA P/CONTRA BAIXO ACUSTICO BLACK 6",
+    "unit": "UN",
+    "unit_price": 105.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000242",
+    "name": "CAPA P/CONTRA BAIXO ACUSTICO EXPORT LINE (BAIXOLAO)",
+    "unit": "UN",
+    "unit_price": 282.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000050",
+    "name": "CAPA P/CONTRA BAIXO COLORS",
+    "unit": "UN",
+    "unit_price": 60.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000417",
+    "name": "CAPA P/CONTRA BAIXO GOTA NOVA EDIÇAO",
+    "unit": "UN",
+    "unit_price": 72.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008205",
+    "name": "CAPA P/CX. SATELITE COBERTURA NYLON C  /FORRO",
+    "unit": "UN",
+    "unit_price": 180.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000374",
+    "name": "CAPA P/ESTANTE STAY 1,30 CM ESPECIAL",
+    "unit": "UN",
+    "unit_price": 280.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000323",
+    "name": "CAPA P/FERRAGENS CONGAS(SUPORTE) ESPECIA",
+    "unit": "UN",
+    "unit_price": 140.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000134",
+    "name": "CAPA P/FERRAGENS DE BATERIA BLACK 600 C/EVA (T.PADRAO)",
+    "unit": "UN",
+    "unit_price": 114.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000324",
+    "name": "CAPA P/FERRAGENS PEQUENA ATÉ 60CM ESPECIAL",
+    "unit": "UN",
+    "unit_price": 165.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000246",
+    "name": "CAPA P/GUITARRA FORMATO EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 233.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000521",
+    "name": "CAPA P/GUITARRA INFANTIL BLACK 600",
+    "unit": "UN",
+    "unit_price": 59.4,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000006992",
+    "name": "CAPA P/GUITARRA INFANTIL STD N 600",
+    "unit": "UN",
+    "unit_price": 28.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000140",
+    "name": "CAPA P/GUITARRA LES PAUL BLACK 600",
+    "unit": "UN",
+    "unit_price": 64.9,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008605",
+    "name": "CAPA P/GUITARRA SEMI- ACUSTICA BLACK 600",
+    "unit": "UN",
+    "unit_price": 74.8,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000343",
+    "name": "CAPA P/JOGO PRATOS BATERIA(14 ATÉ 22) ESPECIAL",
+    "unit": "UN",
+    "unit_price": 168.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000142",
+    "name": "CAPA P/JOGO PRATOS BATERIA(14/16/20) BLACK 600",
+    "unit": "UN",
+    "unit_price": 91.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000342",
+    "name": "CAPA P/JOGO PRATOS BATERIA(14/16/20) ESPECIAL",
+    "unit": "UN",
+    "unit_price": 152.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008670",
+    "name": "CAPA P/MESA DE PALCO ACRÍLICO ESPECIAL",
+    "unit": "UN",
+    "unit_price": 220.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000375",
+    "name": "CAPA P/MESA DE SOM 60X50X12 ESPECIAL",
+    "unit": "UN",
+    "unit_price": 210.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008540",
+    "name": "CAPA P/MESA DE SOM ATÉ 30X22X12 ESPECIAL",
+    "unit": "UN",
+    "unit_price": 135.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008597",
+    "name": "CAPA P/MESA DE SOM BLACK 600 YAMAHA MG 12",
+    "unit": "UN",
+    "unit_price": 71.5,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000562",
+    "name": "CAPA P/MESA SOM CRISTAL COBERTURA ATÉ 95X83X  29X12'",
+    "unit": "UN",
+    "unit_price": 56.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000545",
+    "name": "CAPA P/PANDEIRO 10/11 ESPECIAL",
+    "unit": "UN",
+    "unit_price": 51.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000010",
+    "name": "CAPA P/PANDEIRO 11 STD N 600",
+    "unit": "UN",
+    "unit_price": 16.5,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000149",
+    "name": "CAPA P/PANDEIRO DUPLO 8 E 10 BLACK 600",
+    "unit": "UN",
+    "unit_price": 70.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000150",
+    "name": "CAPA P/PANDEIRO MEIA LUA BLACK 600",
+    "unit": "UN",
+    "unit_price": 30.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000151",
+    "name": "CAPA P/PANDEIRO MEIA LUA STD",
+    "unit": "UN",
+    "unit_price": 16.5,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000987",
+    "name": "CAPA P/PEDAL DE BATERIA SIMPLES BLACK 600",
+    "unit": "UN",
+    "unit_price": 82.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000379",
+    "name": "CAPA P/PEDALEIRA ATÉ 60X25 CM ESPECIAL",
+    "unit": "UN",
+    "unit_price": 220.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000228",
+    "name": "CAPA P/PEDALEIRA BLACK / LUXO 60X26X12CM",
+    "unit": "UN",
+    "unit_price": 71.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000135",
+    "name": "CAPA P/PEDALEIRA BLACK 600 ATÉ 30X22X12CM",
+    "unit": "UN",
+    "unit_price": 53.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000390",
+    "name": "CAPA P/PIANO DIGITAL (GB -1) COBERTURA EM  NYLON C/FORRO ACOPLADO MEIA CALDA",
+    "unit": "UN",
+    "unit_price": 340.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000249",
+    "name": "CAPA P/PIANO DIGITAL (GRAN PIANO) COBERTURA EM  NYLON C/FORRO ACOPLADO CALDA INTEIRA",
+    "unit": "UN",
+    "unit_price": 620.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008539",
+    "name": "CAPA P/PIANO YAMAHA P-145/225 EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 349.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008716",
+    "name": "CAPA P/PIANO YAMAHA P45/125 BL  ACK 600",
+    "unit": "UN",
+    "unit_price": 125.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000152",
+    "name": "CAPA P/REBOLO 12X50 BLACK 600",
+    "unit": "UN",
+    "unit_price": 72.5,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000349",
+    "name": "CAPA P/REBOLO 12X50 CM ESPECIAL",
+    "unit": "UN",
+    "unit_price": 144.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000350",
+    "name": "CAPA P/REPINIQUE 08X30 CM ESPECIAL",
+    "unit": "UN",
+    "unit_price": 100.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000012",
+    "name": "CAPA P/REPIQUE 12X30 CM STANDARD",
+    "unit": "UN",
+    "unit_price": 29.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000156",
+    "name": "CAPA P/REPIQUE 12X30CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 61.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008688",
+    "name": "CAPA P/RETORNO NOVITEC 12\" BLACK 600",
+    "unit": "UN",
+    "unit_price": 160.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008627",
+    "name": "CAPA P/RIBALTA ESPECIAL",
+    "unit": "UN",
+    "unit_price": 320.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000001009",
+    "name": "CAPA P/SAX ALTO EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 106.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000010010",
+    "name": "CAPA P/SAX SOPRANO EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 107.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000161",
+    "name": "CAPA P/SAX TENOR BLACK 600",
+    "unit": "UN",
+    "unit_price": 59.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000255",
+    "name": "CAPA P/SAX TENOR EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 132.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000162",
+    "name": "CAPA P/SURDO 16X50CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 95.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000114",
+    "name": "CAPA P/SURDO BATERIA 14X37CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 84.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000163",
+    "name": "CAPA P/SURDO SAMBA 18X50CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 113.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000352",
+    "name": "CAPA P/SURDO SAMBA 18X60 CM ESPECIAL",
+    "unit": "UN",
+    "unit_price": 228.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000165",
+    "name": "CAPA P/SURDO SAMBA 18X60CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 158.2,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000003992",
+    "name": "CAPA P/SURDO SAMBA 24X60 CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 145.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000171",
+    "name": "CAPA P/TAMBORIM BLACK 600 C/PORTA BAQUETA",
+    "unit": "UN",
+    "unit_price": 30.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000173",
+    "name": "CAPA P/TAN TAN 14X70 CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 84.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008637",
+    "name": "CAPA P/TECLADO  YAMAHA PSR-E473 BLACK 600",
+    "unit": "UN",
+    "unit_price": 95.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000400",
+    "name": "CAPA P/TECLADO BLACK 600  P/KORG PA600",
+    "unit": "UN",
+    "unit_price": 100.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007555",
+    "name": "CAPA P/TECLADO BLACK 600  P/ROLAND XPS-10",
+    "unit": "UN",
+    "unit_price": 95.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008728",
+    "name": "CAPA P/TECLADO BLACK 600 P/  SX 720/920",
+    "unit": "UN",
+    "unit_price": 95.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000069",
+    "name": "CAPA P/TECLADO BLACK 600 P/CASIO CTK-3500( 6  1 TECLAS)",
+    "unit": "UN",
+    "unit_price": 95.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000199",
+    "name": "CAPA P/TECLADO BLACK 600 P/DIVERSOS 49 TECLAS",
+    "unit": "UN",
+    "unit_price": 76.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000175",
+    "name": "CAPA P/TECLADO BLACK 600 P/DIVERSOS 73/76 TECLAS",
+    "unit": "UN",
+    "unit_price": 114.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000193",
+    "name": "CAPA P/TECLADO BLACK 600 P/YAMAHA DGX230/  DGX220/DGX200",
+    "unit": "UN",
+    "unit_price": 114.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008619",
+    "name": "CAPA P/TECLADO COBERTURA CRISTAL  PSR 473 TECL  AS",
+    "unit": "UN",
+    "unit_price": 26.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008723",
+    "name": "CAPA P/TECLADO COBERTURA CRISTAL P/CASIO CDP 160",
+    "unit": "UN",
+    "unit_price": 31.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008724",
+    "name": "CAPA P/TECLADO COBERTURA CRISTAL P/CASIO CTK  700",
+    "unit": "UN",
+    "unit_price": 24.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000415",
+    "name": "CAPA P/TECLADO COBERTURA CRISTAL P/DIVERSOS 49 TECLAS",
+    "unit": "UN",
+    "unit_price": 23.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000414",
+    "name": "CAPA P/TECLADO COBERTURA CRISTAL P/DIVERSOS 61 TECLAS",
+    "unit": "UN",
+    "unit_price": 24.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000399",
+    "name": "CAPA P/TECLADO COBERTURA CRISTAL P/DIVERSOS 73/76 TECLAS",
+    "unit": "UN",
+    "unit_price": 29.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007655",
+    "name": "CAPA P/TECLADO COBERTURA CRISTAL P/DIVERSOS 88 TECLAS",
+    "unit": "UN",
+    "unit_price": 31.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008722",
+    "name": "CAPA P/TECLADO COBERTURA CRISTAL P/PIANO YAMA  HA P-145/225",
+    "unit": "UN",
+    "unit_price": 31.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008620",
+    "name": "CAPA P/TECLADO COBERTURA CRISTAL YAMAHA PS  R E- 383",
+    "unit": "UN",
+    "unit_price": 26.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008676",
+    "name": "CAPA P/TECLADO CONTROLADOR ARTURIA - MINILAB 3",
+    "unit": "UN",
+    "unit_price": 140.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000325",
+    "name": "CAPA P/TECLADO CRISTAL P/ YAMAHA P/45/85/95/125 88 TECLAS",
+    "unit": "UN",
+    "unit_price": 31.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000986",
+    "name": "CAPA P/TECLADO EXPORT LINE P/ MODELO M6",
+    "unit": "UN",
+    "unit_price": 246.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000765",
+    "name": "CAPA P/TECLADO EXPORT LINE P/ MODELO SX 620",
+    "unit": "UN",
+    "unit_price": 246.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000767",
+    "name": "CAPA P/TECLADO EXPORT LINE P/ MODELO SX 780",
+    "unit": "UN",
+    "unit_price": 246.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000297",
+    "name": "CAPA P/TECLADO EXPORT LINE P/DIVERSOS 61TECLAS",
+    "unit": "UN",
+    "unit_price": 246.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000550",
+    "name": "CAPA P/TECLADO EXPORT LINE P/DIVERSOS 73/76 TE  CLAS",
+    "unit": "UN",
+    "unit_price": 340.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000001829",
+    "name": "CAPA P/TECLADO EXPORT LINE P/DIVERSOS 88 TECLAS",
+    "unit": "UN",
+    "unit_price": 349.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000768",
+    "name": "CAPA P/TECLADO EXPORT LINE P/MODELO M7",
+    "unit": "UN",
+    "unit_price": 246.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007637",
+    "name": "CAPA P/TECLADO EXPORT LINE P/ROLAND XPS-10",
+    "unit": "UN",
+    "unit_price": 151.2,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008692",
+    "name": "CAPA P/TECLADO EXPORT LINE P/ROLAND XPS-30",
+    "unit": "UN",
+    "unit_price": 246.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008725",
+    "name": "CAPA P/TECLADO NORD STAGE 4 COMPACT - EXPORT  LINE",
+    "unit": "UN",
+    "unit_price": 302.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000018",
+    "name": "CAPA P/TECLADO STANDARD P/DIVERSOS 61TECL  AS",
+    "unit": "UN",
+    "unit_price": 44.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008718",
+    "name": "CAPA P/TECLADO YAMAHA PSR E 363/373 ' BLACK 600",
+    "unit": "UN",
+    "unit_price": 95.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008636",
+    "name": "CAPA P/TECLADO YAMAHA PSR-E273/383 BLACK 600",
+    "unit": "UN",
+    "unit_price": 95.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000999",
+    "name": "CAPA P/TECLADO YAMAHA SX 700 BLACK 600",
+    "unit": "UN",
+    "unit_price": 95.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000202",
+    "name": "CAPA P/TON TON BATERIA 08X22 CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 48.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000203",
+    "name": "CAPA P/TON TON BATERIA 10X25CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 57.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000206",
+    "name": "CAPA P/TON TON BATERIA 14X30 CM BLACK 600",
+    "unit": "UN",
+    "unit_price": 80.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000363",
+    "name": "CAPA P/TON TON BATERIA 14X30 ESPECIAL",
+    "unit": "UN",
+    "unit_price": 189.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000205",
+    "name": "CAPA P/TON TON BATERIA13X28 BLACK 600",
+    "unit": "UN",
+    "unit_price": 70.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000209",
+    "name": "CAPA P/TROMBONE CURTO EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 144.1,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000302",
+    "name": "CAPA P/TROMBONE DE PISTO/VARA EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 161.7,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000208",
+    "name": "CAPA P/TROMBONE VARA/PISTO BLACK 600",
+    "unit": "UN",
+    "unit_price": 84.7,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000304",
+    "name": "CAPA P/TROMPA EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 188.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000210",
+    "name": "CAPA P/TROMPETE BLACK 600",
+    "unit": "UN",
+    "unit_price": 58.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000306",
+    "name": "CAPA P/TUBA EXPORT LINE (SINFONICA)",
+    "unit": "UN",
+    "unit_price": 345.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000211",
+    "name": "CAPA P/TUMBADORA BLACK 600",
+    "unit": "UN",
+    "unit_price": 130.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000364",
+    "name": "CAPA P/TUMBADORA ESPECIAL",
+    "unit": "UN",
+    "unit_price": 350.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007107",
+    "name": "CAPA P/UKULELE BLACK 600 CONCERT",
+    "unit": "UN",
+    "unit_price": 40.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008640",
+    "name": "CAPA P/UKULELE SOPRANO BLACK 600",
+    "unit": "UN",
+    "unit_price": 40.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007622",
+    "name": "CAPA P/UKULELE STD 600",
+    "unit": "UN",
+    "unit_price": 19.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008641",
+    "name": "CAPA P/UKULELE TENOR BLACK 600",
+    "unit": "UN",
+    "unit_price": 40.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000089",
+    "name": "CAPA P/VIOLA CINTURADA BLACK 600",
+    "unit": "UN",
+    "unit_price": 64.9,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000086",
+    "name": "CAPA P/VIOLA CINTURADA COLORS",
+    "unit": "UN",
+    "unit_price": 52.8,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008098",
+    "name": "CAPA P/VIOLA CINTURADA LUXO LEVE",
+    "unit": "UN",
+    "unit_price": 54.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000090",
+    "name": "CAPA P/VIOLA DE COCHO BLACK 600",
+    "unit": "UN",
+    "unit_price": 64.9,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000091",
+    "name": "CAPA P/VIOLAO CLASSICO BLACK 600",
+    "unit": "UN",
+    "unit_price": 76.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000420",
+    "name": "CAPA P/VIOLAO CLASSICO GOTA NOVA EDIÇAO",
+    "unit": "UN",
+    "unit_price": 76.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000092",
+    "name": "CAPA P/VIOLAO FLAT BLACK 600",
+    "unit": "UN",
+    "unit_price": 76.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000310",
+    "name": "CAPA P/VIOLAO FLAT EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 263.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000421",
+    "name": "CAPA P/VIOLAO FOLK 12 CORDAS GOTA NOVA EDIÇAO",
+    "unit": "UN",
+    "unit_price": 84.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000096",
+    "name": "CAPA P/VIOLAO FOLK BLACK 600",
+    "unit": "UN",
+    "unit_price": 80.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000312",
+    "name": "CAPA P/VIOLAO FOLK EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 272.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000422",
+    "name": "CAPA P/VIOLAO FOLK GOTA NOVA EDIÇAO",
+    "unit": "UN",
+    "unit_price": 80.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000095",
+    "name": "CAPA P/VIOLÃO FOLK JUMBO BLACK 600",
+    "unit": "UN",
+    "unit_price": 80.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000313",
+    "name": "CAPA P/VIOLAO FOLK JUMBO EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 272.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008024",
+    "name": "CAPA P/VIOLAO FOLK JUMBO LUXO LEVE",
+    "unit": "UN",
+    "unit_price": 69.5,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008023",
+    "name": "CAPA P/VIOLAO FOLK LUXO LEVE",
+    "unit": "UN",
+    "unit_price": 69.5,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000336",
+    "name": "CAPA P/VIOLAO FOLK SEMI CASE",
+    "unit": "UN",
+    "unit_price": 169.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000098",
+    "name": "CAPA P/VIOLAO INFANTIL 1/2 BLACK 600",
+    "unit": "UN",
+    "unit_price": 63.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008161",
+    "name": "CAPA P/VIOLÃO INFANTIL 1/2 LUXO LEVE",
+    "unit": "UN",
+    "unit_price": 52.8,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000027",
+    "name": "CAPA P/VIOLÃO INFANTIL 1/2 STD N 600",
+    "unit": "UN",
+    "unit_price": 28.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000097",
+    "name": "CAPA P/VIOLAO INFANTIL 3/4 BLACK 600",
+    "unit": "UN",
+    "unit_price": 63.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000221",
+    "name": "CAPA P/VIOLÃO INFANTIL 3/4 COLLORS",
+    "unit": "UN",
+    "unit_price": 52.8,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007860",
+    "name": "CAPA P/VIOLAO INFANTIL 3/4 EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 212.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000222",
+    "name": "CAPA P/VIOLINO 3/4 E 4/4 BLACK 600",
+    "unit": "UN",
+    "unit_price": 75.9,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000223",
+    "name": "CAPA P/VIOLONCELLO BLACK / LUXO",
+    "unit": "UN",
+    "unit_price": 195.8,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000314",
+    "name": "CAPA P/VIOLONCELLO EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 480.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000224",
+    "name": "CAPA P/ZABUMBA 16X22 BLACK 600",
+    "unit": "UN",
+    "unit_price": 84.7,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000225",
+    "name": "CAPA P/ZABUMBA 18X22 BLACK 600",
+    "unit": "UN",
+    "unit_price": 84.7,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000226",
+    "name": "CAPA P/ZABUMBA 20X22 BLACK 600",
+    "unit": "UN",
+    "unit_price": 84.7,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000006669",
+    "name": "CAPA PARA PEDESTAL BLACK 600",
+    "unit": "UN",
+    "unit_price": 160.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000006670",
+    "name": "CAPA PARA PEDESTAL ESPECIAL",
+    "unit": "UN",
+    "unit_price": 340.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000667",
+    "name": "CAPA PARA TALHA BLACK 600",
+    "unit": "UN",
+    "unit_price": 120.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000327",
+    "name": "CAPA TECLADO CRISTAL P/473",
+    "unit": "UN",
+    "unit_price": 24.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000049",
+    "name": "CAPA TECLADO CTS - 200 /300 - COLORS",
+    "unit": "UN",
+    "unit_price": 79.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000473",
+    "name": "CAPA TECLADO PSR473 BLACK 600",
+    "unit": "UN",
+    "unit_price": 95.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000443",
+    "name": "CAPA VIOLAO FOLK 12 CORDAS COLORS",
+    "unit": "UN",
+    "unit_price": 72.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000251",
+    "name": "CARTUCHEIRA",
+    "unit": "UN",
+    "unit_price": 90.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000789",
+    "name": "CONTRA BAIXO DE ORQUESTRA EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 650.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000026",
+    "name": "CONTRA BAIXO SEMI CASE",
+    "unit": "UN",
+    "unit_price": 169.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000423",
+    "name": "CORREIA COURINO 5 CM",
+    "unit": "UN",
+    "unit_price": 18.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000427",
+    "name": "CORREIA NOBUK/BIDIN 5 CM C/FITA DETALHE",
+    "unit": "UN",
+    "unit_price": 25.3,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000428",
+    "name": "CORREIA NOBUK/BIDIN 7 CM COM FITA",
+    "unit": "UN",
+    "unit_price": 28.6,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000006719",
+    "name": "CORREIA NYLON",
+    "unit": "1",
+    "unit_price": 0.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000425",
+    "name": "CORREIA STANDARD CARDAÇO 5 CM",
+    "unit": "UN",
+    "unit_price": 18.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000315",
+    "name": "ESTOJO P/ ARCO DE VIOLONCELLO EXPORT LINE",
+    "unit": "UN",
+    "unit_price": 30.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000552",
+    "name": "FITA CBRQ 40 PRETA",
+    "unit": "KG",
+    "unit_price": 33.6,
+    "ncm": "58063200",
+    "wholesale_price": 0.0,
+    "cost_price": 84.0
+  },
+  {
+    "sku": "0000000000024",
+    "name": "GUITARRA SEMI CASE",
+    "unit": "UN",
+    "unit_price": 169.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000549",
+    "name": "MESA DE SOM COBERTURA",
+    "unit": "UN",
+    "unit_price": 180.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008582",
+    "name": "MOCHILA ROAD BLACK 600",
+    "unit": "UN",
+    "unit_price": 190.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000250",
+    "name": "MOCHILA TAMANHO PADRÃO",
+    "unit": "UN",
+    "unit_price": 155.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000253",
+    "name": "NECESSAIRES",
+    "unit": "UN",
+    "unit_price": 13.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000009696",
+    "name": "P/CAIXA ACUSTICA NOVITEC 15\" ESPECIAL",
+    "unit": "UN",
+    "unit_price": 279.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000994",
+    "name": "PANDEIRÃO LINHA BLACK",
+    "unit": "UN",
+    "unit_price": 93.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000645",
+    "name": "PAPELÃO CARTÃO 2,4 MM",
+    "unit": "KG",
+    "unit_price": 8.68,
+    "ncm": "47072000",
+    "wholesale_price": 0.0,
+    "cost_price": 6.2
+  },
+  {
+    "sku": "0000000000381",
+    "name": "PORTA BAQUETA ESPECIAL",
+    "unit": "UN",
+    "unit_price": 99.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000252",
+    "name": "PORTA FERRAMENTA",
+    "unit": "UN",
+    "unit_price": 25.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000001008",
+    "name": "PRATO DE BATERIA 24\" BLACK 600",
+    "unit": "UN",
+    "unit_price": 114.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000009699",
+    "name": "RETORNO DE CHÃO ESPECIAL",
+    "unit": "UN",
+    "unit_price": 310.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000009091",
+    "name": "RETORNO DE CHÃO STD",
+    "unit": "UN",
+    "unit_price": 130.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000160",
+    "name": "SAX SOPRANO BLACK 600",
+    "unit": "UN",
+    "unit_price": 54.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000001100",
+    "name": "SILK DIVERSOS",
+    "unit": "UN",
+    "unit_price": 400.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000009595",
+    "name": "SISTEMA H AUDIO ULTRA 1212",
+    "unit": "UN",
+    "unit_price": 380.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007476",
+    "name": "SUB 15\" BLACK 600",
+    "unit": "UN",
+    "unit_price": 170.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007475",
+    "name": "SUB 15\" ESPECIAL",
+    "unit": "UN",
+    "unit_price": 290.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007576",
+    "name": "SUB 18\" BLACK 600",
+    "unit": "UN",
+    "unit_price": 210.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000007577",
+    "name": "SUB 18\" ESPECIAL",
+    "unit": "UN",
+    "unit_price": 320.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000589",
+    "name": "SUB COBERTURA",
+    "unit": "UN",
+    "unit_price": 319.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000048",
+    "name": "TECLADO BACK 600 PARA WK-6600",
+    "unit": "UN",
+    "unit_price": 114.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008645",
+    "name": "TECLADO BLACK 600 PARA SX 600",
+    "unit": "UN",
+    "unit_price": 95.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000005685",
+    "name": "VIOLA NORMAL LUXO LEVE",
+    "unit": "UN",
+    "unit_price": 62.3,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000000023",
+    "name": "VIOLAO CLASSICO SEMI CASE",
+    "unit": "UN",
+    "unit_price": 169.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008585",
+    "name": "VIOLAO FOLK JUMBO SEMI CASE",
+    "unit": "UN",
+    "unit_price": 179.0,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  },
+  {
+    "sku": "0000000008025",
+    "name": "VIOLAO INFANTIL LUXO LEVE 3/4",
+    "unit": "UN",
+    "unit_price": 62.3,
+    "ncm": "42021220",
+    "wholesale_price": 0.0,
+    "cost_price": 0.0
+  }
+]
