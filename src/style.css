@@ -273,5 +273,23 @@ body { background-image:url('/identidade-mj/concreto-luz.jpg')!important; backgr
 .mj-ledger-totals>span{background:#eef5ef;border-radius:12px;padding:12px 16px;display:flex;flex-direction:column;gap:5px;font-size:12px;color:#56705e}
 .mj-ledger-totals strong{font-size:17px;color:#2d5541}
 @media(max-width:680px){.mj-due-list>div{flex-direction:column}.mj-list-first .mj-entry-list{padding:14px}.mj-ledger-totals{display:grid;grid-template-columns:1fr}}
+/* V5.25 — acrescentar APENAS estas regras após o CSS V5.24; não substituir estilos anteriores. */
+.mj-balance-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.mj-balance-grid.mj-four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mj-balance-stat{min-width:0;background:linear-gradient(135deg,#e5eee4,#f8fbf5);border:1px solid #c3d8c8;border-radius:14px;padding:15px 16px;color:#315748;display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:700}
+.mj-balance-stat strong{font-size:clamp(16px,1.6vw,23px);line-height:1.24;color:#244d40;overflow-wrap:anywhere}
+.mj-balance-stat small{font-size:11px;color:#6f8678;font-weight:500}
+.mj-finance-overview{border:1px solid #d0ddcf}
+.mj-financial-line{display:flex;gap:12px 22px;flex-wrap:wrap;padding:13px 16px;border-radius:13px;border:1px solid #c7dacb;background:linear-gradient(110deg,#e6f0e7,#f8f9f5);color:#315847;font-size:13px}
+.mj-financial-line span{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px}
+.mj-financial-line strong{color:#204f3d;font-size:17px}
+.mj-group-totals{background:#f6f9f5;border:1px solid #dbe6da;border-radius:13px;padding:14px 16px;display:grid;gap:8px}
+.mj-group-totals h3{margin:0 0 4px;font-size:15px}
+.mj-group-totals>div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid #e0e9df;font-size:12px}
+.mj-group-totals strong{text-align:right;color:#2b5c48}
+.mj-finance-report .formgrid{grid-template-columns:repeat(auto-fit,minmax(175px,1fr))}
+.mj-finance-overview .section-title{margin-top:0}
+@media(max-width:850px){.mj-balance-grid.mj-four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.mj-balance-grid,.mj-balance-grid.mj-four{grid-template-columns:1fr 1fr;gap:8px}.mj-balance-stat{padding:12px 10px}.mj-balance-stat strong{font-size:16px}.mj-financial-line{flex-direction:column;gap:9px}.mj-group-totals>div{align-items:flex-start;flex-direction:column}}
 
 
